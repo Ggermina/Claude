@@ -1,0 +1,25 @@
+{
+  "_comment": "Example ICP definition. Replace values per business — the prompt and script never hardcode these.",
+  "target_industries": ["B2B SaaS", "Fintech", "E-commerce infrastructure"],
+  "company_size": {
+    "employee_range": "50-1000",
+    "signal_notes": "Look for team page size, 'about us' headcount mentions, or job board volume."
+  },
+  "geography": ["United States", "Canada", "United Kingdom", "European Union"],
+  "must_have_signals": [
+    "Has a dedicated sales or revenue operations function (careers page listings, team page titles)",
+    "Product is sold to other businesses, not consumers",
+    "Website indicates active growth (recent blog posts, open job postings, funding announcement)"
+  ],
+  "disqualifiers": [
+    "Company is a reseller/agency with no product of its own",
+    "Explicitly consumer-only product with no B2B offering",
+    "Site is a parked domain, under construction, or clearly defunct"
+  ],
+  "deal_size_signals": [
+    "Published pricing tiers",
+    "Enterprise/Contact Sales tier presence",
+    "Named customer logos suggesting company size of buyers",
+    "Employee headcount of the target company itself"
+  ]
+}
